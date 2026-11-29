@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/yashtyagee/Leet_Practise/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0141-linked-list-cycle](https://github.com/yashtyagee/Leet_Practise/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/yashtyagee/Leet_Practise/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/yashtyagee/Leet_Practise/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/yashtyagee/Leet_Practise/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yashtyagee/Leet_Practise/tree/master/0160-intersection-of-two-linked-lists) |
 | [0287-find-the-duplicate-number](https://github.com/yashtyagee/Leet_Practise/tree/master/0287-find-the-duplicate-number) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0092-reverse-linked-list-ii](https://github.com/yashtyagee/Leet_Practise/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/yashtyagee/Leet_Practise/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/yashtyagee/Leet_Practise/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/yashtyagee/Leet_Practise/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yashtyagee/Leet_Practise/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/yashtyagee/Leet_Practise/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/yashtyagee/Leet_Practise/tree/master/0328-odd-even-linked-list) |
@@ -321,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/yashtyagee/Leet_Practise/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/yashtyagee/Leet_Practise/tree/master/0148-sort-list) |
 | [0190-reverse-bits](https://github.com/yashtyagee/Leet_Practise/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/yashtyagee/Leet_Practise/tree/master/0191-number-of-1-bits) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/yashtyagee/Leet_Practise/tree/master/0315-count-of-smaller-numbers-after-self) |
@@ -347,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/yashtyagee/Leet_Practise/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/yashtyagee/Leet_Practise/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/yashtyagee/Leet_Practise/tree/master/0075-sort-colors) |
+| [0148-sort-list](https://github.com/yashtyagee/Leet_Practise/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/yashtyagee/Leet_Practise/tree/master/0217-contains-duplicate) |
 | [0435-non-overlapping-intervals](https://github.com/yashtyagee/Leet_Practise/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/yashtyagee/Leet_Practise/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -532,6 +536,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Merge Sort
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/yashtyagee/Leet_Practise/tree/master/0148-sort-list) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/yashtyagee/Leet_Practise/tree/master/0315-count-of-smaller-numbers-after-self) |
 ## Ordered Set
 |  |
